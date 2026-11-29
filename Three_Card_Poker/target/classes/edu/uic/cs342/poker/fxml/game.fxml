@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Text?>
+<?import javafx.scene.control.TextField?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="edu.uic.cs342.poker.controller.GameController"
+      alignment="TOP_CENTER" spacing="10" styleClass="welcome-root">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+    <Label text="Three Card Poker" styleClass="title"/>
+
+    <Label  fx:id="roundNumLabel" text="Round 1"/>
+    <Label  fx:id="turnNumLabel" text="Player 1's Turn"/>
+    <Label  fx:id="gameStateLabel" text="Take Bets"/>
+
+    <Label  text="Dealer Cards"/>
+
+    <HBox fx:id="dCardsHBOX" alignment="CENTER" spacing="5">
+        <Label  fx:id="dCard1" text="?" styleClass="card"/>
+        <Label  fx:id="dCard2" text="?" styleClass="card"/>
+        <Label  fx:id="dCard3" text="?" styleClass="card"/>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="30">
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="Player 1"/>
+            <Label fx:id="player1Status" text="Player 1 - Your Turn"/>
+            <HBox fx:id="p1CardsHBOX" alignment="CENTER" spacing="5">
+                <Label  fx:id="p1card1" text="?" styleClass="card"/>
+                <Label  fx:id="p1card2" text="?" styleClass="card"/>
+                <Label  fx:id="p1card3" text="?" styleClass="card"/>
+
+            </HBox>
+            <VBox>
+                <Label fx:id="p1WagerLabel" text="Current Wagers: $0"/>
+                <Label fx:id="p1TotalLabel" text="Total Winnings: $0"/>
+            </VBox>
+            <VBox fx:id="player1Controls" alignment="CENTER" spacing="10">
+                <HBox alignment="CENTER" spacing="10">
+                    <Label text="(Required) Ante"/>
+                    <TextField fx:id="p1anteField" promptText="5 to 25"/>
+                </HBox>
+                <HBox alignment="CENTER" spacing="10">
+                    <Label text="(Optional) Pair Plus"/>
+                    <TextField fx:id="p1pairPlusField" promptText="5 to 25"/>
+                </HBox>
+                <Button fx:id="player1BetButton" text="Place Bets" onAction="#handlePlayer1BetButton"/>
+                <HBox>
+                    <Button disable="true" fx:id="player1PlayButton" text="Play" onAction="#handlePlayer1PlayButton"/>
+                    <Button disable="true" fx:id="player1FoldButton" text="Fold" onAction="#handlePlayer1FoldButton"/>
+                </HBox>
+
+            </VBox>
+        </VBox>
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="Player 2"/>
+            <Label fx:id="player2Status" text="Player 2 - Waiting for Player 1"/>
+            <HBox fx:id="p2CardsHBOX" alignment="CENTER" spacing="5">
+                <Label  fx:id="p2card1" text="?" styleClass="card"/>
+                <Label  fx:id="p2card2" text="?" styleClass="card"/>
+                <Label  fx:id="p2card3" text="?" styleClass="card"/>
+
+            </HBox>
+            <VBox>
+                <Label fx:id="p2WagerLabel" text="Current Wagers: $0"/>
+                <Label fx:id="p2TotalLabel" text="Total Winnings: $0"/>
+            </VBox>
+
+            <VBox fx:id="player2Controls" alignment="CENTER" spacing="10" disable="true">
+                <HBox alignment="CENTER" spacing="10">
+                    <Label text="(Required) Ante"/>
+                    <TextField fx:id="p2anteField" promptText="5 to 25"/>
+                </HBox>
+                <HBox alignment="CENTER" spacing="10">
+                    <Label text="(Optional) Pair Plus"/>
+                    <TextField fx:id="p2pairPlusField" promptText="5 to 25"/>
+                </HBox>
+                <Button fx:id="player2BetButton" text="Place Bets" onAction="#handlePlayer2BetButton"/>
+                <HBox>
+                    <Button disable="true" fx:id="player2PlayButton" text="Play" onAction="#handlePlayer2PlayButton"/>
+                    <Button disable="true" fx:id="player2FoldButton" text="Fold" onAction="#handlePlayer2FoldButton"/>
+                </HBox>
+
+            </VBox>
+        </VBox>
+
+    </HBox>
+    <Label  fx:id="messageLabel" text=""/>
+
+</VBox>

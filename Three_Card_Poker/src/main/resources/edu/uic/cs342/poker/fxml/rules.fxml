@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="edu.uic.cs342.poker.controller.RulesController"
+      alignment="CENTER" spacing="8" styleClass="welcome-root">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+
+    <Label text="Three Card Poker - Game Rules" styleClass="title"/>
+
+    <Label text="How the Game Works" styleClass="rules"/>
+    <Label text="There are two players in the game, and each player plays against the dealer separately."/>
+    <Label text="Each player and the dealer will receive 3 cards."/>
+
+    <Label text="Betting Rules" styleClass="rules"/>
+    <Label text="Each player must place an Ante bet between $5 and $25."/>
+    <Label text="Players can also place an optional Pair Plus bet between $5 and $25."/>
+    <Label text="After receiving their cards, players can choose to Play or Fold."/>
+    <Label text="If you choose Play, you will place another bet equal to your Ante bet."/>
+    <Label text="If you choose Fold, you lose your Ante and Pair Plus bets."/>
+
+    <Label text="Dealer Rules" styleClass="rules"/>
+    <Label text="The dealer needs to have a Queen-high hand or better to qualify."/>
+    <Label text="If the dealer does not qualify, your Play bet is returned and your Ante carries over to the next round."/>
+    <Label text="If the dealer qualifies, your hand is compared against the dealer's hand."/>
+
+    <Label text="Hand Rankings" styleClass="rules"/>
+    <Label text="From strongest to weakest:"/>
+    <Label text="Straight Flush, Three of a Kind, Straight, Flush, Pair, High Card."/>
+
+    <Label text="Pair Plus Payouts" styleClass="rules"/>
+    <Label text="Straight Flush: 40 to 1"/>
+    <Label text="Three of a Kind: 30 to 1"/>
+    <Label text="Straight: 6 to 1"/>
+    <Label text="Flush: 3 to 1"/>
+    <Label text="Pair: 1 to 1"/>
+    <Label text="Pair Plus is based on your own cards, even if your hand loses against the dealer."/>
+
+    <Button text="Back to Welcome" onAction="#handleBackButton"/>
+
+</VBox>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<?import javafx.scene.layout.HBox?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="edu.uic.cs342.poker.controller.ResultsController"
+      alignment="CENTER" spacing="20" styleClass="welcome-root">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+    <Label text="Three Card Poker - Round Results" styleClass="title"/>
+
+    <Label fx:id="roundLabel"  text="Round 1"/>
+    <Label fx:id="dealerStatusLabel"  text="Dealer Status 1"/>
+
+
+    <HBox alignment="CENTER" spacing="35">
+
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="Player 1" styleClass="title"/>
+            <Label fx:id="p1ResultLabel" text="Player 1 Result"/>
+            <Label fx:id="p1WinningsLabel" text="Player 1 Round Winnings"/>
+            <Label fx:id="p1totalWinnings" text="Player 1 Total Winnings"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="10">
+            <Label text="Player 2" styleClass="title"/>
+            <Label fx:id="p2ResultLabel" text="Player 2 Result"/>
+            <Label fx:id="p2WinningsLabel" text="Player 2 Round Winnings"/>
+            <Label fx:id="p2totalWinnings" text="Player 2 Total Winnings"/>
+        </VBox>
+
+    </HBox>
+
+    <Button fx:id="playNextRound"   text="Play Next Round" onAction="#handleNextRoundButton"/>
+
+
+</VBox>
