@@ -1,4 +1,4 @@
-# CS 342 Three Card Poker 
+# Three Card Poker 
 This project implements a 3 card poker game using JavaFX. Where players independently compete against the dealer
 
 
