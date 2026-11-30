@@ -15,7 +15,15 @@ mvn clean javafx:run
 ```bash
 mvn clean test
 ```
+## Technologies Used
+- Java 25
+- Maven
+- JUnit
+- FXML
+- JavaFX
+- CSS
 
+  
 ## Responsibilities of Major Software Components
 - Main Class: 
   - This is a class that is used and responsible for loading the different screens, and putting together the navigation for how the user can travel between screens, and changing between the dark and light themes.
