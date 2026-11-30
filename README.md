@@ -97,3 +97,9 @@ Another change I made in this project after receiving feedback, was I simplified
 6. How does your architecture make the application easier to test and maintain?
 - The architecture makes the application easier to test and maintain because each class had its own responsibility and separated using layers. This makes it easier to test because I am able to write tests to test ThreeCardLogic class, separately without having to run the JavaFX application or have controller code. This separates the testing to groups and layers, which is easier to maintain in the long run.
 
+## Video Demonstration
+
+### [Watch the Three Card Poker Game Demo](https://drive.google.com/file/d/1ztetavcYY7kV1RRbY87oTwuyvDxuuq43/view?usp=sharing) 
+
+
+
